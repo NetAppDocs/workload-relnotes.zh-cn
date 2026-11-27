@@ -306,4 +306,10 @@
   <block id="4fa9c0bce2f1b45a04656d29fbfbb564" category="section-title">接收已计划自定义规则运行的通知</block>
   <block id="4d6f8c8df934dbeca93478d52e881ed1" category="inline-link-macro">详细了解计划自定义规则的通知</block>
   <block id="dd5f224f383f9d68ac079aaa66d54733" category="paragraph">为计划的自定义规则启用通知，以便在不登录 Workload Factory 的情况下获取结果。您可以在每次计划运行后接收通知，也可以仅在运行失败或部分成功时接收通知。通知将通过您已设置的渠道发送。手动测试不发送通知。<block ref="c2a6e81c287709afa110081f310adf18" category="inline-link-macro-rx"></block></block>
+  <block id="d27242d4c09d8c87514da12ce13686cf" category="doc">跟踪卷以进行自动 AI 分析</block>
+  <block id="68eb2bcf977ad1777848c2763968bf76" category="paragraph">您可以将卷标记为在检测到延迟问题时自动进行 AI 分析。分析结果将保存 72 小时，并包含在通知电子邮件中，以便您无需自行运行分析即可查看原因。</block>
+  <block id="7c957c99db335692d391818317e98469" category="section-title">更清晰地解释 AI 分析的根本原因</block>
+  <block id="5d5ae6579cd363d7050ca9ed9dc36998" category="paragraph">使用 AI 分析可以更清楚地解释可能导致延迟事件的原因。该分析会检查与 FlexCache、容量池和文件系统相关的问题，以及吞吐量和 IOPS 限制、高 SSD 使用率、写入饱和度以及使用相同资源的其他卷。</block>
+  <block id="d8b3a98e16ebd6e698fb6c48570112ff" category="section-title">延迟分析结果保存 72 小时</block>
+  <block id="d880e6876de7da75b637df83143f9c3e" category="paragraph">延迟分析结果现在可在界面中显示 72 小时而不是 24 小时，因此您可以查看以前对卷的分析。</block>
 </blocks>

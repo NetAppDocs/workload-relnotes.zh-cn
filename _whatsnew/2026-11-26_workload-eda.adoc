@@ -1,0 +1,30 @@
+= 跟踪卷以进行自动 AI 分析
+:allow-uri-read: 
+
+
+
+
+[[track-volumes-for-automatic-ai-analysis]]
+=== 跟踪卷以进行自动 AI 分析
+
+您可以将卷标记为在检测到延迟问题时自动进行 AI 分析。分析结果将保存 72 小时，并包含在通知电子邮件中，以便您无需自行运行分析即可查看原因。
+
+link:https://docs.netapp.com/us-en/workload-eda/task-analyze-latency-issues.html["了解有关分析延迟问题的信息"^]。
+
+
+
+[[clearer-explanations-of-the-root-causes-in-ai-analysis]]
+=== 更清晰地解释 AI 分析的根本原因
+
+使用 AI 分析可以更清楚地解释可能导致延迟事件的原因。该分析会检查与 FlexCache、容量池和文件系统相关的问题，以及吞吐量和 IOPS 限制、高 SSD 使用率、写入饱和度以及使用相同资源的其他卷。
+
+link:https://docs.netapp.com/us-en/workload-eda/task-analyze-latency-issues.html["了解有关分析延迟问题的信息"^]。
+
+
+
+[[latency-analysis-results-kept-for-72-hours]]
+=== 延迟分析结果保存 72 小时
+
+延迟分析结果现在可在界面中显示 72 小时而不是 24 小时，因此您可以查看以前对卷的分析。
+
+link:https://docs.netapp.com/us-en/workload-eda/task-analyze-latency-issues.html["了解有关分析延迟问题的信息"^]。
