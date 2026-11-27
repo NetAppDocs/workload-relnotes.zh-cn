@@ -285,4 +285,25 @@
   <block id="cdad6ce692e2082641da7e7892d7c476" category="inline-link-macro">了解如何将链接与 FSx for ONTAP 文件系统关联</block>
   <block id="f2cb80592d2645e80d96ee47d68c03e3" category="paragraph"><block ref="f2cb80592d2645e80d96ee47d68c03e3" category="inline-link-macro-rx"></block></block>
   <block id="5fd02484bbe1124b48ec6e3c36e522cb" category="section-title">2026年11月26日</block>
+  <block id="3ccacb3236a6f36f11b2ec0009544b17" category="doc">有关 storage VM 名称服务的新建议</block>
+  <block id="fbdd6100f23f5a660b5abe28fcb2b09f" category="paragraph">Workload Factory 现在在架构完善的分析中包含以下有关存储 VM 名称服务的建议：</block>
+  <block id="0c600ff5ff4c2acc3d20b37a757025cf" category="paragraph">*DNS 和 LDAP 服务器冗余*：建议在使用 DNS 的存储虚拟机上至少配置两台 DNS 服务器，并在使用 LDAP 的存储虚拟机上至少配置两台 LDAP 服务器。单个服务器故障可能会阻止名称解析、域身份验证或 NFS 访问。</block>
+  <block id="82f9746d20f9c112b999254d96f68c35" category="section-title">新增卷资源管理器表列</block>
+  <block id="429fbe2106af89a7f2c8096eed7d6005" category="paragraph">卷资源管理器表包含以下新列：</block>
+  <block id="4bfa3a7e5aa20511dfdbd772b20d7cad" category="list-text">*Logical used size*：显示客户端在存储效率节省之前所看到的已用空间。此列默认显示。</block>
+  <block id="1ebe3707797c8e132ba981865e779a06" category="list-text">*接合路径*：显示卷的接合路径。</block>
+  <block id="562ed2eb07dc7098a9a961d97d83a937" category="section-title">在卷资源管理器中管理挂载点</block>
+  <block id="e40a9c1168edd79e419024c31de53d24" category="paragraph">现在，您可以直接从卷资源管理器管理卷在存储 VM 命名空间中的挂载位置。从卷的*高级*菜单中选择*管理挂载点*，将存储 VM 命名空间视为树，然后挂载、卸载或更改卷的挂载点（连接路径）。Workload Factory 在卸载卷之前检查依赖项。无法卸载其下装有其他卷的卷，并且当该卷具有 SMB 共享时会收到警告。</block>
+  <block id="371df73a3011005fb40d8d0e7ec39be5" category="inline-link-macro">了解如何管理装载点</block>
+  <block id="e9c12ef8ae4f8c24e9416be6d78f62bb" category="paragraph"><block ref="e9c12ef8ae4f8c24e9416be6d78f62bb" category="inline-link-macro-rx"></block></block>
+  <block id="fc67722d0e110f79ff44ed37368e589c" category="section-title">新卷的嵌套连接路径</block>
+  <block id="69fc90af1c9281568bdf45e9799d57d6" category="paragraph">创建 volume 时，您现在可以在 *Advanced configuration* 部分输入嵌套连接路径，例如<block ref="6ec7d50bc22104cd5628a14f3ea325a4" prefix=" " category="inline-code"></block>。</block>
+  <block id="7fbf47e0030156e11689a191784df599" category="inline-link-macro">了解如何创建卷</block>
+  <block id="d2cd4d2c639bea241ac3af863cdff7fe" category="paragraph"><block ref="6ec652dec6839d8a408abb1e14dd53fa" category="inline-link-macro-rx"></block> === 自定义规则 自定义规则可从 *架构完善* &gt; *自定义规则* 获取，允许您从架构完善的配置启动规则，并在计划运行完成时接收通知。</block>
+  <block id="5faee5c8e33b5f0b156646e83f976d83" category="section-title">将精心设计的配置定制为自定义规则</block>
+  <block id="e8b3baf216c37f243324e1f7db89338e" category="inline-link-macro">详细了解如何自定义精心设计的配置</block>
+  <block id="4be5fe4be72c28a63c151651aaefe065" category="paragraph">您可以从精心设计的配置中启动自定义规则，以便在保持原始最佳实践的同时应用自己的阈值或范围。Workload Factory 可根据该配置以可编辑的提示打开自定义规则。规则以草稿形式开始，其描述说明了它所基于的配置。 <block ref="598048313c684801b257988e6334f527" category="inline-link-macro-rx"></block></block>
+  <block id="4fa9c0bce2f1b45a04656d29fbfbb564" category="section-title">接收已计划自定义规则运行的通知</block>
+  <block id="4d6f8c8df934dbeca93478d52e881ed1" category="inline-link-macro">详细了解计划自定义规则的通知</block>
+  <block id="dd5f224f383f9d68ac079aaa66d54733" category="paragraph">为计划的自定义规则启用通知，以便在不登录 Workload Factory 的情况下获取结果。您可以在每次计划运行后接收通知，也可以仅在运行失败或部分成功时接收通知。通知将通过您已设置的渠道发送。手动测试不发送通知。<block ref="c2a6e81c287709afa110081f310adf18" category="inline-link-macro-rx"></block></block>
 </blocks>

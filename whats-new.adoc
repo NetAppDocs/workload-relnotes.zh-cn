@@ -20,6 +20,61 @@ summary: 了解NetApp Workload Factory 中工作负载的最新变化。
 
 
 
+[[amazon-fsx-for-netapp-ontap]]
+=== 适用于 NetApp ONTAP 的 Amazon FSX
+
+
+
+==== 有关 storage VM 名称服务的新建议
+
+Workload Factory 现在在架构完善的分析中包含以下有关存储 VM 名称服务的建议：
+
+*DNS 和 LDAP 服务器冗余*：建议在使用 DNS 的存储虚拟机上至少配置两台 DNS 服务器，并在使用 LDAP 的存储虚拟机上至少配置两台 LDAP 服务器。单个服务器故障可能会阻止名称解析、域身份验证或 NFS 访问。
+
+
+
+==== 卷资源管理器增强功能
+
+
+
+===== 新增卷资源管理器表列
+
+卷资源管理器表包含以下新列：
+
+* *Logical used size*：显示客户端在存储效率节省之前所看到的已用空间。此列默认显示。
+* *接合路径*：显示卷的接合路径。
+
+
+
+
+===== 在卷资源管理器中管理挂载点
+
+现在，您可以直接从卷资源管理器管理卷在存储 VM 命名空间中的挂载位置。从卷的*高级*菜单中选择*管理挂载点*，将存储 VM 命名空间视为树，然后挂载、卸载或更改卷的挂载点（连接路径）。Workload Factory 在卸载卷之前检查依赖项。无法卸载其下装有其他卷的卷，并且当该卷具有 SMB 共享时会收到警告。
+
+link:https://docs.netapp.com/us-en/workload-fsx-ontap/manage-volume-settings.html["了解如何管理装载点"]
+
+
+
+===== 新卷的嵌套连接路径
+
+创建 volume 时，您现在可以在 *Advanced configuration* 部分输入嵌套连接路径，例如 `/test1/test2`。
+
+link:https://docs.netapp.com/us-en/workload-fsx-ontap/create-volume.html["了解如何创建卷"] === 自定义规则 自定义规则可从 *架构完善* > *自定义规则* 获取，允许您从架构完善的配置启动规则，并在计划运行完成时接收通知。
+
+
+
+===== 将精心设计的配置定制为自定义规则
+
+您可以从精心设计的配置中启动自定义规则，以便在保持原始最佳实践的同时应用自己的阈值或范围。Workload Factory 可根据该配置以可编辑的提示打开自定义规则。规则以草稿形式开始，其描述说明了它所基于的配置。 link:https://docs.netapp.com/us-en/workload-fsx-ontap/improve-configurations.html["详细了解如何自定义精心设计的配置"]
+
+
+
+===== 接收已计划自定义规则运行的通知
+
+为计划的自定义规则启用通知，以便在不登录 Workload Factory 的情况下获取结果。您可以在每次计划运行后接收通知，也可以仅在运行失败或部分成功时接收通知。通知将通过您已设置的渠道发送。手动测试不发送通知。link:https://docs.netapp.com/us-en/workload-fsx-ontap/manage-custom-rules.html["详细了解计划自定义规则的通知"]
+
+
+
 [[setup-and-administration]]
 === 设置和管理
 
