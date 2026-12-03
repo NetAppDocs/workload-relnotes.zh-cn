@@ -35,22 +35,6 @@
   <block id="2bc4b4a88d694b207aacb90573eb4b7f" category="doc">EDA 工作负载</block>
   <block id="48dc51848c127d267cdd7ab1bcd0fe5e" category="inline-link-macro">了解如何管理 AI 功能</block>
   <block id="8d20116cd01bc3ce31dae628497af0dc" category="paragraph"><block ref="8d20116cd01bc3ce31dae628497af0dc" category="inline-link-macro-rx"></block></block>
-  <block id="8d8c52a0c2cdf249c1bf6acdbd825469" category="doc">凭据和链接的新入门体验</block>
-  <block id="4f9abf683fceb68d04e55eccea1aef30" category="paragraph">Workload Factory 改进了凭据和链接的入门体验，使入门更加简便。创建账号并登录后，在任何工作负载图块（例如 *Storage*）中选择 *Get started*，下一页将逐步引导您完成设置过程。</block>
-  <block id="1641126472d40ab162e3acf05ac611ba" category="section-title">2026年8月30日</block>
-  <block id="c329a6ebc8c0891e88889203e3e31c39" category="doc">可从链接页面创建链接</block>
-  <block id="ef8e743556b96fe2947729361cb5835f" category="paragraph">现在，除了 FSx for ONTAP 库存页面和文件系统概述页面之外，您还可以直接从"管理"菜单中的"链接"页面创建链接。</block>
-  <block id="b65fab1584e1a15fb6cd01b1fb573a1f" category="inline-link-macro">详细了解如何创建链接</block>
-  <block id="619b54ce9e8c031c19256b4d8d750363" category="doc">节省计算器更新</block>
-  <block id="e5dcb68e9a92c735dc0967956647bc80" category="paragraph">您可以仅使用查看、规划和分析权限，比较在 FSx for ONTAP 文件系统上运行 Microsoft SQL Server 工作负载的各种成本组成部分（如存储、计算、SQL 许可证、快照和克隆）与 Elastic Block Store (EBS)、FSx for Windows File Server 及本地存储之间的差异。</block>
-  <block id="fa97573f07318758714d48498eeb8beb" category="inline-link-macro">探索数据库工作负载的节省</block>
-  <block id="99e479d341973e05fca0c15ab9ffdad2" category="list-text"><block ref="99e479d341973e05fca0c15ab9ffdad2" category="inline-link-macro-rx"></block></block>
-  <block id="a5ca0e96d815aa95d08fcc15e4dee05c" category="inline-link-macro">数据库工作负载的权限</block>
-  <block id="6c371a91504dc6f98ab6ece596f7ab2f" category="list-text"><block ref="6c371a91504dc6f98ab6ece596f7ab2f" category="inline-link-macro-rx"></block></block>
-  <block id="c82db17d9640cb358a39977100613e95" category="section-title">工作负载标识</block>
-  <block id="9c2440b961ba52df8467b29a146f98ba" category="list-text">Workload Factory 现在可识别连接到部署在不同区域的 FSx for ONTAP 存储的主机的工作负载。</block>
-  <block id="c48db719590b6821db48e6238f4be1c4" category="list-text">改进的工作负载检测逻辑现在可以发现其他工作负载类型并提高调查结果的准确性。</block>
-  <block id="5755a9e38430cc58eec03f6a091d949b" category="paragraph"><block ref="3b334f327ff595e44f743e1d47e519c8" category="inline-link-macro-rx"></block>。</block>
   <block id="08b543f700a568688a9f78d874d0ce8b" category="doc">增强的SSD容量通知</block>
   <block id="f37e9239265205bdf39af7b4def6f75a" category="paragraph">SSD 容量管理通知现在包括用于排查自动化故障的详细错误消息。系统会针对以下情况发送通知：容量增加成功、增加操作期间出现错误、容量检查失败、阈值警告以及相关建议。错误详细信息包括具体的故障原因，例如缺少权限、正在进行并发更新、AWS 冷却期或 CloudWatch 指标检索问题。</block>
   <block id="4a3354724a06bbb8040fa512f39a5e07" category="inline-link-macro">了解SSD容量管理</block>
@@ -312,4 +296,28 @@
   <block id="5d5ae6579cd363d7050ca9ed9dc36998" category="paragraph">使用 AI 分析可以更清楚地解释可能导致延迟事件的原因。该分析会检查与 FlexCache、容量池和文件系统相关的问题，以及吞吐量和 IOPS 限制、高 SSD 使用率、写入饱和度以及使用相同资源的其他卷。</block>
   <block id="d8b3a98e16ebd6e698fb6c48570112ff" category="section-title">延迟分析结果保存 72 小时</block>
   <block id="d880e6876de7da75b637df83143f9c3e" category="paragraph">延迟分析结果现在可在界面中显示 72 小时而不是 24 小时，因此您可以查看以前对卷的分析。</block>
+  <block id="04556c74f7c9223762decef63608883b" category="paragraph">Workload Factory 现在对架构完善的仪表板进行了以下增强。</block>
+  <block id="5f925015e75fbb7dfa6778590f6c2651" category="section-title">在精心设计的分析中针对 SAP HANA 工作负载的新建议</block>
+  <block id="b66bbfdd4fd7623cce53abe60540ab2d" category="paragraph">Workload Factory 现在在针对 FSx for ONTAP 文件系统的架构完善的分析中包含以下 SAP HANA 配置：</block>
+  <block id="a9dadee45008213cf46f2ae95986bc53" category="list-text">*针对 SAP HANA 的勒索软件防护*：建议在 SAP HANA 数据和日志卷上禁用 NetApp 采用 AI 技术的自主勒索软件防护 (ARP/AI)，并使用 SnapCenter 防篡改快照对其进行保护。</block>
+  <block id="6ce582d8626348b1afa470ace6bc913e" category="list-text">*单一可用区部署*：建议将 SAP HANA 数据和日志卷放置在单一可用区文件系统上。</block>
+  <block id="ca2a819177ef3610833633b5c443a33b" category="list-text">*适用于 SAP HANA 的专用存储虚拟机*：建议使用专用于 SAP HANA 的存储虚拟机。</block>
+  <block id="192cf1f946aed764b0857ea164462db6" category="list-text">*单独的数据和日志卷的存储虚拟机*：建议从单独的存储虚拟机提供 SAP HANA 数据和日志卷。</block>
+  <block id="6942f5deb33a61e29122849499927a3d" category="list-text">*专用卷*：建议使用单独的 SAP HANA 数据、日志和共享卷。</block>
+  <block id="30e741198e4627f443dcd17c2f527c4d" category="list-text">*卷样式*：推荐为 SAP HANA 数据、日志和共享卷使用 FlexVol 卷。</block>
+  <block id="d875632931b9181d397027c5144052d9" category="list-text">*NFS TCP 最大传输大小*：建议在为 SAP HANA 提供服务的存储 VM 上将 NFS TCP 最大传输大小设置为 262144。</block>
+  <block id="49eae458882854ffbf45ad02f095857f" category="list-text">*子网放置*：建议将运行 SAP HANA 的 EC2 实例部署在与保存 SAP HANA 卷的文件系统相同的子网中。</block>
+  <block id="5487556f3fbe61724ff97f80026ed8e5" category="list-text">*应用程序一致性快照*：建议使用适用于 SAP HANA 的 SnapCenter 插件或 SAP HANA 数据快照来保护 SAP HANA 数据卷。</block>
+  <block id="00a8ca917beb03526b07434f6c0fb254" category="list-text">*冷数据分层*：建议对 SAP HANA 数据、日志和共享卷采用“无”分层策略，以便将活动数据库数据保留在高性能存储上。</block>
+  <block id="ca101be566f8341257f265f448aad86e" category="section-title">针对架构良好的分析中的 Kubernetes 工作负载的新建议</block>
+  <block id="658fe045b0eab317fea6ceeedf1139cf" category="paragraph">Workload Factory 现在在针对 FSx for ONTAP 文件系统的架构完善的分析中包含以下 Kubernetes 配置：</block>
+  <block id="47d669050bd59ccea09fc812a18f329c" category="list-text">*快照到期*：建议删除 Kubernetes 中的 VolumeSnapshot，以便 Kubernetes 和存储保持同步。</block>
+  <block id="2c5a57c478ee9a3897628f46d27e8a50" category="list-text">*非活动 NAS 卷*和*非活动块设备*：建议将数据归档到容量池层或删除 Kubernetes 中的持久卷。</block>
+  <block id="c2723574b7b24efce94ae55a9ff04b0b" category="list-text">*将 Trident 用于 Kubernetes 持久卷*：建议使用 NetApp Trident 配置 Kubernetes 持久卷，以便 Kubernetes 管理整个卷生命周期。</block>
+  <block id="73d86c57454e8b8e4b09057f5ad3e330" category="list-text">*Trident 配置模型*：建议在大规模 Kubernetes 环境中使用 Trident NAS Economy 配置。</block>
+  <block id="6e03059b15eab2e3b00b1152cf9c68c3" category="list-text">*卷数*：建议在达到卷限制之前减少文件系统上的卷数，以便 Kubernetes 可以在达到限制后创建新的持久卷。</block>
+  <block id="6ce18c9c7aa181cdb8b92986f3958778" category="list-text">*卷容量余量*：对于支持 Kubernetes 持久卷的卷，建议扩展持久卷声明或使用 Trident _Autogrow Policy_，而不是调整卷的大小。80% 的阈值保持不变。</block>
+  <block id="b6af150d5d6c3f82f920761fd66f2565" category="inline-link-macro">详细了解架构完善的分析。</block>
+  <block id="8e4dacfb945c258df13bc60bbad7d217" category="paragraph"><block ref="8e4dacfb945c258df13bc60bbad7d217" category="inline-link-macro-rx"></block></block>
+  <block id="c0fdb6f406322afcc6afc64d24f54e27" category="section-title">2026年11月27日</block>
 </blocks>
